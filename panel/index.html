@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8"><meta name="google" content="notranslate"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><meta name="theme-color" content="#223DAE">
+<title>L’ardoise de Delphine</title>
+<link rel="icon" href="../img/icono.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../css/web.css"><link rel="stylesheet" href="panel.css">
+</head>
+<body>
+<header class="pcab"><h1 data-t="titulo"></h1><div class="pbot"><a id="ayuda" href="guia.html"></a><button type="button" id="idioma"></button></div></header>
+<div class="modo" id="modo" hidden></div>
+<div class="tabs" role="tablist"><button role="tab" id="t-hoy" aria-controls="p-hoy" data-tab="hoy" data-t="tabHoy"></button><button role="tab" id="t-carta" aria-controls="p-carta" data-tab="carta" data-t="tabCarta"></button><button role="tab" id="t-aviso" aria-controls="p-aviso" data-tab="aviso" data-t="tabAviso"></button></div>
+<main class="panel">
+<section id="p-hoy" role="tabpanel" aria-labelledby="t-hoy">
+  <div class="fila2"><label><span data-t="fecha"></span><input type="date" id="fecha"></label><label><span data-t="precio"></span><input id="precio" inputmode="decimal"></label></div>
+  <div id="cursos"></div>
+  <details class="pegar"><summary data-t="pegarT"></summary><p data-t="pegarP"></p><textarea id="pegar" rows="5" placeholder="Entrée : œuf mimosa&#10;Plat : poulet rôti&#10;Dessert : tiramisu&#10;16€"></textarea><button type="button" class="boton claro" id="leer" data-t="leer"></button><p id="leido" role="status"></p></details>
+  <button type="button" class="texto" id="borrar" data-t="borrar"></button>
+</section>
+<section id="p-carta" role="tabpanel" aria-labelledby="t-carta" hidden><p data-t="cartaP"></p><div id="listas"></div></section>
+<section id="p-aviso" role="tabpanel" aria-labelledby="t-aviso" hidden>
+  <label class="chk"><input type="checkbox" id="cerrado"><span data-t="cerrado"></span></label>
+  <label><span data-t="vuelta"></span><input type="date" id="vuelta"></label><p data-t="avisoP"></p>
+</section>
+</main>
+<div class="pie-panel"><p id="msg" role="status"></p><div><button type="button" class="boton claro" id="imagen" data-t="imagen"></button><button type="button" class="boton" id="publicar" data-t="publicar"></button></div></div>
+<dialog id="dlg"><form method="dialog"><h2 id="dlg-t"></h2><input id="buscar" autocomplete="off"><div id="chips"></div><div id="otro" hidden><label>Français<input data-l="fr"></label><label>Español<input data-l="es"></label><label>English<input data-l="en"></label><label>Nederlands<input data-l="nl"></label><p data-t="otroP"></p><button type="button" class="boton" id="usar" data-t="usar"></button></div><button class="texto" value="x" data-t="cancelar"></button></form></dialog>
+<dialog id="dimg"><form method="dialog"><canvas id="lienzo" width="1080" height="1350"></canvas><p data-t="imgP"></p><div class="fila2"><button type="button" class="boton" id="compartir" data-t="compartir"></button><button type="button" class="boton claro" id="bajar" data-t="bajar"></button></div><button class="texto" value="x" data-t="cerrar"></button></form></dialog>
+<dialog id="dpin"><form method="dialog"><h2>PIN</h2><input id="pin" type="password" autocomplete="current-password" aria-label="PIN"><button class="boton" value="ok" data-t="publicar"></button><button class="texto" value="x" formnovalidate data-t="cancelar"></button></form></dialog>
+<script src="../js/datos.js"></script><script src="panel.js"></script>
+</body></html>
